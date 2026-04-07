@@ -1,0 +1,8 @@
+base   mediaplus
+author Justin
+email  admin@example.com
+date   2026-03-05
+name   MediaPlus - Enhanced Media Manager
+desc   Replaces the default DokuWiki media manager with a feature-rich, customizable version featuring grid/list views, drag-drop upload, image editing, batch operations, usage tracking, and more.
+url    https://www.dokuwiki.org/plugin:mediaplus
+version 2.22.1

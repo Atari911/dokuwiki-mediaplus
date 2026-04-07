@@ -1,0 +1,21 @@
+Windows Registry Editor Version 5.00
+
+; MediaPlus - Generic "Open With Default App" protocol handler
+; Registers "openwith:" as a URI scheme that downloads the file
+; and opens it with the Windows default application for its type.
+;
+; BEFORE IMPORTING: Edit the path below to match where you saved
+; open-with-default.ps1 on your system.
+;
+; v2.0.0
+
+[HKEY_CLASSES_ROOT\openwith]
+@="URL:Open With Default App via MediaPlus"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\openwith\shell]
+
+[HKEY_CLASSES_ROOT\openwith\shell\open]
+
+[HKEY_CLASSES_ROOT\openwith\shell\open\command]
+@="powershell.exe -ExecutionPolicy Bypass -File \"C:\\MediaPlus\\open-with-default.ps1\" \"%1\""
